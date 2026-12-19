@@ -1,5 +1,5 @@
-/* Ufficio Taozi Patente B - service worker (build da8eebe336) */
-const CACHE = 'patente-da8eebe336';
+/* Ufficio Taozi Patente B - service worker (build aecea36e56) */
+const CACHE = 'patente-aecea36e56';
 const AUDIO_CACHE = 'patente-audio-v1';
 const AUDIO_MAX = 400;
 
